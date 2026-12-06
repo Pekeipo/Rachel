@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080d1c">
+    <title>De pipo para sabrina</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/animaciones.css">
+    <link rel="stylesheet" href="css/adaptable.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Parisienne&family=Space+Mono&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="fondo-estrellas" id="fondoEstrellas"></div>
+
+    <header class="barra-superior">
+        <a href="#" class="logo" aria-label="Proyecto 022">
+            <span class="logo-punto"></span>
+            De Pipo para una persona maravillosa
+        </a>
+
+        <button id="botonMusica" class="boton-musica" type="button">
+            ♫ Activar música
+        </button>
+    </header>
+
+    <main>
+
+        <!-- PANTALLA 1: ESTRELLA Y CORAZÓN -->
+        <section id="pantallaInicio" class="pantalla pantalla-activa">
+            <div class="inicio-contenido">
+
+                <p class="etiqueta">UN PEQUEÑO REGALO PARA TI</p>
+
+                <div class="estrella-corazon" id="estrellaCorazon">
+                    <span class="estrella">✦</span>
+                    <span class="corazon">♥</span>
+                </div>
+
+                <h1>Hola, Sabrina <span class="azul">💙</span></h1>
+
+                <p class="texto-inicio">
+                    Hay cosas que no necesitan ser enormes
+                    para ser especiales.
+                </p>
+
+                <p class="texto-secundario">
+                    Preparé algo con mucho cariño para ti.
+                </p>
+
+                <button class="boton-principal" id="abrirRegalo">
+                    Abrir mi regalo
+                    <span>→</span>
+                </button>
+
+            </div>
+        </section>
+
+
+        <!-- PANTALLA 2: DIÁLOGO -->
+        <section id="pantallaDialogo" class="pantalla">
+            <div class="dialogo-contenido">
+
+                <p class="etiqueta">ANTES DE CONTINUAR</p>
+
+                <div class="escena-dialogo">
+                    <div class="simbolo-dialogo">♥</div>
+
+                    <div class="caja-dialogo">
+                        <p id="textoDialogo">
+                            ¡Hola, Sabrina!
+                        </p>
+                    </div>
+                </div>
+
+                <div class="opciones-dialogo" id="opcionesDialogo">
+                    <button class="boton-opcion" data-opcion="0">
+                        ¡A ver qué preparaste!
+                    </button>
+
+                    <button class="boton-opcion" data-opcion="1">
+                        Me da curiosidad...
+                    </button>
+
+                    <button class="boton-opcion" data-opcion="2">
+                        ¡Sorpréndeme!
+                    </button>
+                </div>
+
+                <button class="boton-principal oculto" id="irCarta">
+                    Continuar
+                    <span>→</span>
+                </button>
+
+            </div>
+        </section>
+
+
+        <!-- PANTALLA 3: CARTA -->
+        <section id="pantallaCarta" class="pantalla">
+            <div class="carta-contenido">
+
+                <p class="etiqueta">UNAS PALABRAS PARA TI</p>
+
+                <article class="hoja-carta">
+                    <div class="carta-decoracion">✦</div>
+
+                    <p class="saludo-carta">Querida Sabrina:</p>
+
+                    <div class="texto-carta">
+                        <p>
+                            Hoy quería tomarme un momento para
+                            dedicarte algo especial.
+                        </p>
+
+                        <p>
+                            <!-- ESCRIBE AQUÍ TU MENSAJE PERSONAL -->
+                        No sé si alguna vez te he dicho todo esto de la manera correcta.
+                        A veces las palabras se quedan cortas cuando intentas explicar lo importante que alguien puede llegar a ser para ti.
+                        Pero quiero que sepas que cada momento contigo es algo que valoro muchísimo.
+                        Espero que este nuevo año de tu vida venga lleno de cosas bonitas, momentos increíbles y muchas razones para sonreír.
+                        Y espero poder estar presente en muchos de esos momentos.
+                        Con muchísimo cariño ❤️
+                        </p>
+
+                        <p>
+                            Espero que este pequeño detalle te recuerde
+                            lo mucho que mereces ser feliz.
+                        </p>
+                    </div>
+
+                    <p class="despedida-carta">Con mucho cariño,</p>    
+                    <p class="firma-carta">Alguien que te aprecia "pipo" 💙</p>
+                </article>
+
+                <button class="boton-principal" id="irSorpresa">
+                    Ver mi sorpresa
+                    <span>→</span>
+                </button>
+
+            </div>
+        </section>
+
+
+        <!-- PANTALLA 4: SORPRESA FINAL -->
+        <section id="pantallaFinal" class="pantalla">
+            <div class="final-contenido">
+
+                <p class="etiqueta">UN DÍA PARA RECORDAR</p>
+
+                <h2>¡Felices 22, Sabrina!</h2>
+
+                <p class="final-subtitulo">
+                    Hoy celebramos a una persona muy especial.
+                </p>
+
+                <div class="marco-imagen">
+                    <img
+                        src="assets/imagenes/sorpresa.jpg"
+                        alt="Una imagen especial preparada para Sabrina"
+                        onerror="this.style.display='none'; document.getElementById('imagenPendiente').style.display='flex';"
+                    >
+
+                    <div id="imagenPendiente" class="imagen-pendiente">
+                        <span>✦</span>
+                        <p>Aquí irá tu imagen especial</p>
+                    </div>
+                </div>
+
+                <div class="dedicatoria-final">
+                    <span class="corazon-final">♥</span>
+
+                    <p>
+                        Que este nuevo año de tu vida esté lleno
+                        de momentos bonitos, personas que te quieran
+                        y razones para sonreír.
+                    </p>
+
+                    <p class="frase-final">
+                        Nunca dejes de brillar, Sabrina.
+                    </p>
+                </div>
+
+                <button class="boton-secundario" id="volverInicio">
+                    Volver a leer
+                </button>
+
+                <p class="cierre">Hecho con cariño para Sabrina · 022</p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <audio id="musicaFondo" loop preload="none">
+        <source src="assets/musica/ambiente.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="js/dialogos.js"></script>
+    <script src="js/carta.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/principal.js"></script>
+
+</body>
+</html>

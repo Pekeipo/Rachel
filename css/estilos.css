@@ -1,0 +1,431 @@
+
+:root {
+    --fondo: #070b16;
+    --fondo-secundario: #0c1428;
+    --azul: #4d8dff;
+    --azul-claro: #91baff;
+    --azul-brillo: #2775ff;
+    --blanco: #f2f5ff;
+    --texto: #aebbd3;
+    --borde: rgba(112, 160, 255, 0.2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background:
+        radial-gradient(ellipse at 50% 35%, #142344 0%, transparent 55%),
+        var(--fondo);
+    color: var(--blanco);
+    font-family: "DM Sans", sans-serif;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.barra-superior {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.logo {
+    color: #b8caff;
+    font-family: "Space Mono", monospace;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+.logo-punto {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin-right: 8px;
+    border-radius: 50%;
+    background: var(--azul);
+    box-shadow: 0 0 12px var(--azul);
+}
+
+.boton-musica {
+    padding: 10px 17px;
+    color: var(--azul-claro);
+    background: rgba(23, 43, 80, 0.5);
+    border: 1px solid var(--borde);
+    border-radius: 30px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.boton-musica:hover {
+    background: rgba(53, 100, 180, 0.25);
+    border-color: var(--azul);
+}
+
+.pantalla {
+    display: none;
+    min-height: 100vh;
+    width: 100%;
+    padding: 110px 20px 55px;
+    align-items: center;
+    justify-content: center;
+}
+
+.pantalla-activa {
+    display: flex;
+    animation: aparecerPantalla 0.8s ease;
+}
+
+.inicio-contenido,
+.dialogo-contenido,
+.carta-contenido,
+.final-contenido {
+    width: 100%;
+    max-width: 760px;
+    text-align: center;
+    margin: auto;
+}
+
+.etiqueta {
+    color: var(--azul-claro);
+    font-family: "Space Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 28px;
+}
+
+.estrella-corazon {
+    width: 145px;
+    height: 145px;
+    margin: 0 auto 28px;
+    display: grid;
+    place-items: center;
+    position: relative;
+}
+
+.estrella,
+.corazon {
+    position: absolute;
+    font-size: 95px;
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.estrella {
+    color: #a5d3ff;
+    text-shadow: 0 0 15px #4d8dff, 0 0 40px #2775ff;
+}
+
+.corazon {
+    color: #76aaff;
+    opacity: 0;
+    transform: scale(0.2);
+    text-shadow: 0 0 18px #4d8dff, 0 0 45px #2775ff;
+}
+
+.estrella-corazon.transformado .estrella {
+    opacity: 0;
+    transform: scale(1.8) rotate(90deg);
+}
+
+.estrella-corazon.transformado .corazon {
+    opacity: 1;
+    transform: scale(1);
+}
+
+h1 {
+    font-size: clamp(35px, 7vw, 58px);
+    font-weight: 700;
+    margin-bottom: 17px;
+}
+
+.azul {
+    color: var(--azul-claro);
+}
+
+.texto-inicio {
+    max-width: 460px;
+    margin: 0 auto 12px;
+    color: #d5e0f7;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.texto-secundario {
+    color: #8192b1;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.boton-principal {
+    padding: 15px 25px;
+    color: white;
+    background: linear-gradient(120deg, #2464ca, #438eff);
+    border: 1px solid rgba(166, 203, 255, 0.4);
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 8px 30px rgba(39, 117, 255, 0.2);
+    transition: 0.3s;
+}
+
+.boton-principal:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(39, 117, 255, 0.4);
+}
+
+.boton-principal span {
+    margin-left: 12px;
+}
+
+.boton-secundario {
+    margin-top: 25px;
+    padding: 12px 22px;
+    background: transparent;
+    border: 1px solid var(--borde);
+    color: var(--azul-claro);
+    border-radius: 10px;
+}
+
+.boton-secundario:hover {
+    background: rgba(77, 141, 255, 0.12);
+}
+
+.escena-dialogo {
+    max-width: 580px;
+    margin: 0 auto 28px;
+    padding: 35px;
+    background: linear-gradient(145deg, #101c35, #080e1e);
+    border: 1px solid var(--borde);
+    border-radius: 18px;
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.3);
+}
+
+.simbolo-dialogo {
+    font-size: 45px;
+    color: var(--azul-claro);
+    text-shadow: 0 0 20px var(--azul);
+    margin-bottom: 22px;
+}
+
+.caja-dialogo {
+    min-height: 85px;
+    display: grid;
+    place-items: center;
+}
+
+.caja-dialogo p {
+    font-family: "Space Mono", monospace;
+    color: #e0eaff;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.opciones-dialogo {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 420px;
+    margin: auto;
+}
+
+.boton-opcion {
+    padding: 14px;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    background: rgba(20, 37, 68, 0.65);
+    color: #dce8ff;
+    transition: 0.25s;
+}
+
+.boton-opcion:hover {
+    border-color: var(--azul);
+    background: rgba(48, 92, 160, 0.25);
+    transform: translateX(5px);
+}
+
+.oculto {
+    display: none !important;
+}
+
+/* CARTA */
+
+.hoja-carta {
+    position: relative;
+    max-width: 650px;
+    margin: 0 auto 30px;
+    padding: 48px 55px;
+    text-align: left;
+    color: #24334d;
+    background:
+        linear-gradient(rgba(255, 255, 255, 0.96), rgba(235, 242, 255, 0.96)),
+        #edf2fc;
+    border-radius: 4px 4px 14px 4px;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.45);
+    transform: rotate(-0.5deg);
+}
+
+.carta-decoracion {
+    text-align: center;
+    color: #477fd1;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.saludo-carta {
+    font-family: "Parisienne", cursive;
+    font-size: 35px;
+    color: #193d70;
+    margin-bottom: 24px;
+}
+
+.texto-carta {
+    font-size: 15px;
+    line-height: 2;
+}
+
+.texto-carta p {
+    margin-bottom: 18px;
+}
+
+.despedida-carta {
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.firma-carta {
+    font-family: "Parisienne", cursive;
+    font-size: 29px;
+    color: #245da8;
+    margin-top: 8px;
+}
+
+/* FINAL */
+
+.final-contenido h2 {
+    font-size: clamp(34px, 7vw, 54px);
+    margin-bottom: 12px;
+}
+
+.final-subtitulo {
+    color: var(--texto);
+    margin-bottom: 30px;
+    font-size: 15px;
+}
+
+.marco-imagen {
+    width: 100%;
+    max-width: 600px;
+    min-height: 260px;
+    margin: 0 auto 25px;
+    padding: 9px;
+    border: 1px solid var(--borde);
+    border-radius: 17px;
+    background: linear-gradient(145deg, #14284d, #080e1e);
+    box-shadow: 0 15px 50px rgba(30, 90, 180, 0.18);
+    overflow: hidden;
+}
+
+.marco-imagen img {
+    display: block;
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.imagen-pendiente {
+    min-height: 260px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+    color: var(--azul-claro);
+    background: radial-gradient(circle, #19315b, #080e1e);
+    border-radius: 10px;
+}
+
+.imagen-pendiente span {
+    font-size: 55px;
+    text-shadow: 0 0 25px var(--azul);
+}
+
+.imagen-pendiente p {
+    font-size: 13px;
+}
+
+.dedicatoria-final {
+    max-width: 540px;
+    margin: auto;
+    color: #c3d1e9;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.corazon-final {
+    display: block;
+    color: var(--azul-claro);
+    font-size: 28px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 20px var(--azul);
+}
+
+.frase-final {
+    margin-top: 15px;
+    color: #a8c8ff;
+    font-weight: 700;
+}
+
+.cierre {
+    margin-top: 45px;
+    color: #637797;
+    font-family: "Space Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.fondo-estrellas {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.particula {
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: #a9cbff;
+    opacity: 0.5;
+    box-shadow: 0 0 8px #4d8dff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

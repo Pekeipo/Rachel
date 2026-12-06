@@ -1,0 +1,99 @@
+
+@media (max-width: 700px) {
+    .barra-superior {
+        padding: 20px 5%;
+    }
+
+    .logo {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .boton-musica {
+        padding: 9px 12px;
+        font-size: 10px;
+    }
+
+    .pantalla {
+        padding: 100px 18px 40px;
+    }
+
+    .etiqueta {
+        font-size: 9px;
+        letter-spacing: 2.5px;
+    }
+
+    .estrella-corazon {
+        width: 120px;
+        height: 120px;
+    }
+
+    .estrella,
+    .corazon {
+        font-size: 78px;
+    }
+
+    .texto-inicio {
+        font-size: 16px;
+    }
+
+    .escena-dialogo {
+        padding: 25px 17px;
+    }
+
+    .caja-dialogo p {
+        font-size: 13px;
+    }
+
+    .boton-opcion {
+        font-size: 13px;
+    }
+
+    .hoja-carta {
+        padding: 32px 24px;
+    }
+
+    .saludo-carta {
+        font-size: 30px;
+    }
+
+    .texto-carta {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .marco-imagen {
+        min-height: 200px;
+    }
+
+    .marco-imagen img {
+        max-height: 330px;
+    }
+
+    .imagen-pendiente {
+        min-height: 200px;
+    }
+
+    .dedicatoria-final {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 380px) {
+    .logo {
+        font-size: 9px;
+    }
+
+    .boton-musica {
+        font-size: 9px;
+        padding: 8px 10px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .hoja-carta {
+        padding: 28px 18px;
+    }
+}
